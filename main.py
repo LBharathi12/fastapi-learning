@@ -16,7 +16,7 @@ def about():
 def profile():
     return {
          "name": "Bharathi",
-        "experience": "Fresher"
+        "experience": "Software Engineer"
     }
 
 @app.get("/skills")
