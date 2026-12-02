@@ -27,3 +27,30 @@ def skills():
             "FastAPI"
         ]
     }
+
+@app.get("/contact")
+def contact():
+    return {
+        "email": "bharathi@example.com",
+        "city": "Chennai"
+    }
+
+@app.get("/company")
+def company():
+    return {
+    "company": "Cognizant",
+    "location": "Chennai"
+    }
+
+@app.get("/education")
+def education():
+    return {
+    "degree": "ECE",
+    "year": "2026"
+}
+
+@app.get("/career-goal")
+def career():
+    return {
+    "goal": "Python Backend Developer"
+}
